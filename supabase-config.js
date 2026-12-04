@@ -15,5 +15,5 @@ if (supabaseIsConfigured && !window.supabase) {
 if (supabaseIsConfigured && window.supabase) {
   window.sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 } else if (!supabaseIsConfigured) {
-  console.error('Configure SUPABASE_URL and SUPABASE_ANON_KEY in .env and start the app with "node server.js" (or "npm start").');
+  console.error('Configure SUPABASE_URL and SUPABASE_ANON_KEY in .env (local) or Vercel Environment Variables (deployed) and start with "npm start".');
 }
