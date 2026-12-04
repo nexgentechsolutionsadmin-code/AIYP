@@ -1,0 +1,5 @@
+.env
+.env.*
+supabase/
+dev-server.js
+README.md
