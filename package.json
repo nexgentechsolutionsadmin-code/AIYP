@@ -1,0 +1,9 @@
+{
+  "name": "aiyp-political-party-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "All India Youth Party (AIYP) public & membership portal",
+  "scripts": {
+    "start": "node dev-server.js"
+  }
+}

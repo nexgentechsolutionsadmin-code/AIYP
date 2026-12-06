@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIYP Member Login | அகில இந்திய இளைஞர் கட்சி - உறுப்பினர் உள்நுழைவு</title>
+  <meta name="description"
+    content="Official Member Login & Mobile OTP Portal for All India Youth Party (AIYP) - அகில இந்திய இளைஞர் கட்சி." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Libre+Baskerville:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="card-page-body">
+  <!-- Topbar with Language Selection -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_title">அதிகாரப்பூர்வ மக்கள் தளம் • அகில இந்திய இளைஞர் கட்சி</span>
+      </div>
+      <div class="topbar-right">
+        <!-- Language Selector Pill -->
+        <div class="lang-switch-wrap" title="Choose Language / இந்திய மொழிகள்">
+          <select id="globalLangSelect" class="lang-select-dropdown" aria-label="Choose Language">
+            <option value="ta">🇮🇳 தமிழ் (Tamil)</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="hi">🇮🇳 हिन्दी (Hindi)</option>
+            <option value="te">🇮🇳 తెలుగు (Telugu)</option>
+            <option value="ml">🇮🇳 മലയാളം (Malayalam)</option>
+            <option value="kn">🇮🇳 ಕನ್ನಡ (Kannada)</option>
+            <option value="bn">🇮🇳 বাংলা (Bengali)</option>
+            <option value="mr">🇮🇳 मराठी (Marathi)</option>
+            <option value="gu">🇮🇳 ગુજરાતી (Gujarati)</option>
+            <option value="pa">🇮🇳 ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="or">🇮🇳 ଓଡ଼ିଆ (Odia)</option>
+          </select>
+        </div>
+        <a href="index.html" class="topbar-back-btn" data-i18n="btn_home">← முகப்பு</a>
+        <a href="register.html" class="topbar-gold-btn" data-i18n="btn_join_member">உறுப்பினர் சேர்க்கை</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Header -->
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <a class="brand-wrap brand-admin-link" href="index.html" aria-label="All India Youth Party Home">
+        <div class="brand-mark aiyp-brand-logo">
+          <img src="assets/aiyp_handshake_logo.png" alt="AIYP Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <strong data-i18n="brand_name_main">அகில இந்திய</strong>
+          <span data-i18n="brand_name_sub">இளைஞர் கட்சி</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+      <div class="nav-menu">
+        <a href="index.html" data-i18n="nav_home">முகப்பு</a>
+        <a href="index.html#principles" data-i18n="nav_principles">கொள்கைகள்</a>
+        <a href="index.html#leadership" data-i18n="nav_leadership">தலைமை</a>
+        <a href="index.html#manifesto" data-i18n="nav_manifesto">தேர்தல் அறிக்கை</a>
+        <a href="register.html" data-i18n="btn_join_member">உறுப்பினர் சேர்க்கை</a>
+        <a href="card.html" class="nav-highlight-link" data-i18n="nav_card_portal">🪪 உறுப்பினர் அட்டை</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Dedicated Member Login Hero Banner -->
+  <section class="card-portal-hero">
+    <div class="container">
+      <div class="portal-hero-content">
+        <div class="badge-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="auth_card_title">மின்னஞ்சல் சரிபார்ப்பு</span>
+        </div>
+        <h1 data-i18n="btn_member_login">கழக உறுப்பினர் உள்நுழைவு</h1>
+        <p class="portal-hero-lead" data-i18n="auth_intro_text">
+        Enter your email address to receive a secure six-digit verification code.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Login Content -->
+  <main class="card-main-portal">
+    <div class="container">
+      <div class="form-column auth-card" style="max-width: 580px; margin: 0 auto;">
+        <div class="form-header-bar">
+          <div class="form-header-title">
+            <span class="pulse-dot"></span>
+            <strong data-i18n="auth_card_title">Email verification</strong>
+          </div>
+          <span class="step-badge" data-i18n="auth_step">படி 1 / 2</span>
+        </div>
+
+        <div class="auth-card-body">
+          <p class="auth-intro" data-i18n="auth_intro_text">
+            Enter your email address to receive a secure six-digit verification code. Check your spam folder if it does not arrive.
+          </p>
+
+          <form id="otpRequestForm" class="auth-subform">
+            <label>
+              <span><span data-i18n="lbl_mobile_input">Email address</span> <span class="req">*</span></span>
+              <input type="email" id="loginEmailInput" placeholder="you@example.com" autocomplete="email" required />
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-auth" id="sendOtpBtn">
+              <span data-i18n="btn_send_otp">📲 OTP பெறுக</span>
+            </button>
+          </form>
+
+          <!-- OTP ENTRY BOX -->
+          <div class="otp-verify-box hidden" id="otpVerifyBox">
+            <div class="otp-code-notice">
+              <div class="otp-banner-icon">✉️</div>
+              <div class="otp-banner-text">
+                <strong><span data-i18n="otp_sent_to">Verification code sent to</span> <span id="displayOtpEmail"></span></strong>
+                <span data-i18n="otp_spam_hint">Check your inbox and spam folder. The code contains six digits.</span>
+              </div>
+            </div>
+
+            <form id="otpSubmitForm" class="auth-subform">
+              <label>
+                <span><span data-i18n="lbl_enter_otp">Enter the 6-digit code</span> <span class="req">*</span></span>
+                <input type="text" id="otpCodeInput" class="otp-large-input" placeholder="• • • • • •"
+                  inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required />
+              </label>
+
+              <div class="auth-btn-group">
+                <button type="submit" class="btn btn-primary btn-auth" id="verifyOtpBtn">
+                  <span data-i18n="btn_verify_otp">✓ சரிபார்த்து அட்டையை திறக்கவும்</span>
+                </button>
+                <button type="button" class="btn-resend-link" id="resendOtpBtn" data-i18n="btn_resend">Resend code</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="auth-footer-links">
+            <span>
+              <span data-i18n="lbl_new_member">புதிய உறுப்பினரா?</span>
+              <a href="register.html" id="linkGoRegister" style="font-weight: 900; color: var(--tvk-red);" data-i18n="link_register_here">புதிய பதிவு
+                செய்க (Register) →</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p><span data-i18n="footer_copyright">© 2026 All India Youth Party (AIYP). All rights reserved.</span> &nbsp;|&nbsp; <span data-i18n="footer_designed_by">Designed and developed by</span> <a href="https://www.nexgentechs.in/" target="_blank" rel="noopener noreferrer" class="dev-credit-link"><strong>NexGen Tech Solutions</strong></a> &nbsp;|&nbsp; <a href="admin.html" class="dev-credit-link">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
+  <script src="/env.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="language-translations.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
