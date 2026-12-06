@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIYP Admin Control Center | அகில இந்திய இளைஞர் கட்சி</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="admin.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Admin Topbar -->
+      <header class="admin-topbar">
+        <div class="brand-wrap">
+          <div class="brand-mark aiyp-brand-logo">
+            <img src="assets/aiyp_handshake_logo.png" alt="AIYP Logo" class="brand-logo-img" />
+          </div>
+          <div class="brand-text">
+            <strong>ALL INDIA</strong>
+            <span>YOUTH PARTY ADMIN</span>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <a class="status-pill" href="index.html">← Back to Website</a>
+          <a class="status-pill highlight" href="card.html">🪪 View ID Card Portal</a>
+          <button type="button" class="status-pill logout-pill hidden" id="adminLogoutBtn">🚪 Logout</button>
+        </div>
+      </header>
+
+      <!-- Login Screen -->
+      <main class="auth-screen" id="loginScreen">
+        <section class="login-panel">
+          <div class="panel-header">
+            <p class="eyebrow">Official Headquarters Access</p>
+            <h1>AIYP Admin Login</h1>
+            <p class="login-sub">அகில இந்திய இளைஞர் கட்சி - நிர்வாகக் கட்டுப்பாட்டு மையம்</p>
+          </div>
+
+          <form id="loginForm" class="login-form">
+            <label>
+              <span>Admin Email / நிர்வாகி மின்னஞ்சல்</span>
+              <input type="email" id="adminEmail" placeholder="admin@example.com" autocomplete="username" required />
+            </label>
+
+            <label>
+              <span>Password / கடவுச்சொல்</span>
+              <input type="password" id="adminPassword" placeholder="Enter password" autocomplete="current-password" required />
+            </label>
+
+            <button type="submit" class="primary-btn">🔓 Login to Admin Portal</button>
+          </form>
+        </section>
+      </main>
+
+      <!-- Dashboard Screen -->
+      <main class="dashboard hidden" id="dashboardScreen">
+        <div class="admin-nav-tabs">
+          <button type="button" class="admin-tab active" id="tabImages" data-target="imagesSection">🖼️ All Images Manager (படங்கள் மேலாண்மை)</button>
+          <button type="button" class="admin-tab" id="tabBranding" data-target="brandingSection">⚙️ Site Settings & Texts</button>
+          <button type="button" class="admin-tab" id="tabMembers" data-target="membersSection">🪪 Registered Members & Cards (<span id="memberCountBadge">0</span>)</button>
+        </div>
+
+        <!-- 1. ALL IMAGES MANAGER SECTION -->
+        <section class="dashboard-grid images-manager-grid" id="imagesSection">
+          <div class="images-control-panel">
+            <div class="panel-head">
+              <p class="eyebrow">Dynamic Media Assets Control</p>
+              <h2>All Images Manager (அனைத்து படங்கள் தேர்வு & மேலாண்மை)</h2>
+              <p class="panel-desc">Customize or upload all official website and member card images. Changes reflect immediately across the public website and dynamic ID cards.</p>
+            </div>
+
+            <div class="image-uploader-grid">
+              
+              <!-- 1. Hero Background Image -->
+              <div class="image-card-box">
+                <div class="image-card-header">
+                  <strong>1. Hero Background Image (முகப்பு பின்னணி படம்)</strong>
+                  <span class="img-rec-tag">Recommended: 1920x1080</span>
+                </div>
+                <div class="img-preview-box" id="previewHeroBgBox">
+                  <div class="img-preview-thumb" id="thumbHeroBg"></div>
+                </div>
+                <div class="img-actions-row">
+                  <label class="btn-img-upload">
+                    <span>📁 Upload Custom</span>
+                    <input type="file" id="uploadHeroBg" accept="image/*" />
+                  </label>
+                  <button type="button" class="btn-img-preset" data-type="heroBg" data-val="assets/leader_stage_flag.png">Stage with Party Flag</button>
+                  <button type="button" class="btn-img-preset" data-type="heroBg" data-val="assets/aiyp_hero_bg.jpg">AIYP Hero Banner</button>
+                </div>
+              </div>
+
+              <!-- 2. Party Logo / Emblem -->
+              <div class="image-card-box">
+                <div class="image-card-header">
+                  <strong>2. Party Logo / Emblem (கட்சி லோகோ / சின்னம்)</strong>
+                  <span class="img-rec-tag">Recommended: 500x500 (PNG)</span>
+                </div>
+                <div class="img-preview-box" id="previewLogoBox">
+                  <div class="img-preview-thumb circle" id="thumbLogo"></div>
+                </div>
+                <div class="img-actions-row">
+                  <label class="btn-img-upload">
+                    <span>📁 Upload Custom</span>
+                    <input type="file" id="uploadLogo" accept="image/*" />
+                  </label>
+                  <button type="button" class="btn-img-preset" data-type="partyLogo" data-val="assets/aiyp_handshake_logo.png">Handshake Emblem</button>
+                  <button type="button" class="btn-img-preset" data-type="partyLogo" data-val="assets/aiyp_flag_plain.png">Party Flag</button>
+                </div>
+              </div>
+
+              <!-- 3. Leader Portrait Photo -->
+              <div class="image-card-box">
+                <div class="image-card-header">
+                  <strong>3. Leader Portrait Photo (தலைவர் புகைப்படம்)</strong>
+                  <span class="img-rec-tag">Recommended: 800x800</span>
+                </div>
+                <div class="img-preview-box" id="previewLeaderBox">
+                  <div class="img-preview-thumb" id="thumbLeader"></div>
+                </div>
+                <div class="img-actions-row">
+                  <label class="btn-img-upload">
+                    <span>📁 Upload Custom</span>
+                    <input type="file" id="uploadLeader" accept="image/*" />
+                  </label>
+                  <button type="button" class="btn-img-preset" data-type="leaderPhoto" data-val="assets/leader_gandhi_ramesh_cutout.png">Gandhi Ramesh. P (No Background)</button>
+                  <button type="button" class="btn-img-preset" data-type="leaderPhoto" data-val="assets/leader_stage_flag.png">Stage Address</button>
+                </div>
+              </div>
+
+              <!-- 4. ID Card Watermark / Emblem -->
+              <div class="image-card-box">
+                <div class="image-card-header">
+                  <strong>4. ID Card Watermark (அடையாள அட்டை வாட்டர்மார்க்)</strong>
+                  <span class="img-rec-tag">Recommended: 400x400</span>
+                </div>
+                <div class="img-preview-box" id="previewCardBgBox">
+                  <div class="img-preview-thumb" id="thumbCardBg"></div>
+                </div>
+                <div class="img-actions-row">
+                  <label class="btn-img-upload">
+                    <span>📁 Upload Custom</span>
+                    <input type="file" id="uploadCardBg" accept="image/*" />
+                  </label>
+                  <button type="button" class="btn-img-preset" data-type="cardBg" data-val="assets/aiyp_flag_emblem.png">AIYP Tricolor Emblem</button>
+                  <button type="button" class="btn-img-preset" data-type="cardBg" data-val="assets/aiyp_handshake_logo.png">Handshake Logo</button>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="img-save-bar">
+              <button type="button" class="primary-btn" id="btnSaveAllImages">💾 Save All Image Changes (அனைத்தையும் சேமிக்க)</button>
+              <button type="button" class="btn-reset-images" id="btnResetAllImages">🔄 Reset to Defaults</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. SITE TEXTS & BRANDING SETTINGS -->
+        <section class="dashboard-grid hidden" id="brandingSection">
+          <aside class="preview-panel">
+            <div class="preview-header">
+              <p class="eyebrow">Live Preview</p>
+              <h2>Website Branding</h2>
+            </div>
+
+            <div class="branding-preview" id="brandingPreview">
+              <div class="preview-logo-row">
+                <div class="mini-brand">
+                  <div class="mini-mark aiyp-brand-logo">
+                    <img src="assets/aiyp_handshake_logo.png" alt="AIYP Logo" class="brand-logo-img" id="brandingPreviewLogo" />
+                  </div>
+                  <div>
+                    <strong>ALL INDIA</strong>
+                    <span>YOUTH PARTY</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preview-hero">
+                <div class="preview-overlay">
+                  <small>ALL INDIA YOUTH PARTY • அகில இந்திய இளைஞர் கட்சி</small>
+                  <h3 id="previewHeadlineText">Youth Power for a Progressive, Transparent & United Nation.</h3>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <section class="update-panel">
+            <div class="panel-head">
+              <p class="eyebrow">Update Center</p>
+              <h2>Site Texts & Titles</h2>
+            </div>
+
+            <form id="updateForm" class="update-form">
+              <label>
+                <span>Website Title</span>
+                <input type="text" id="siteTitle" value="ALL INDIA YOUTH PARTY | அகில இந்திய இளைஞர் கட்சி | Official Platform" />
+              </label>
+
+              <label>
+                <span>Hero Headline</span>
+                <textarea id="heroText" rows="3">Youth Power for a Progressive, Transparent & United Nation.</textarea>
+              </label>
+
+              <label>
+                <span>Announcement Message</span>
+                <textarea id="announcementText" rows="3">Official public platform for youth leadership, open governance, and citizen empowerment.</textarea>
+              </label>
+
+              <button type="submit" class="primary-btn">💾 Update Settings</button>
+            </form>
+          </section>
+        </section>
+
+        <!-- 3. MEMBERS DIRECTORY SECTION -->
+        <section class="members-panel hidden" id="membersSection">
+          <div class="members-header-bar">
+            <div>
+              <p class="eyebrow">Database</p>
+              <h2>Registered AIYP Members & Digital ID Cards</h2>
+            </div>
+            <div class="members-search-wrap admin-header-controls">
+              <input type="text" id="memberSearchInput" placeholder="🔍 Search by name, ID, phone or district..." />
+              <button type="button" class="primary-btn admin-export-btn" id="exportMembersCsvBtn">⬇️ Export CSV</button>
+            </div>
+          </div>
+
+          <div class="members-table-container">
+            <table class="members-table">
+              <thead>
+                <tr>
+                  <th>Photo</th>
+                  <th>Member ID</th>
+                  <th>Name</th>
+                  <th>District / Constituency</th>
+                  <th>Phone</th>
+                  <th>Blood</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="membersTableBody">
+                <!-- Dynamically filled -->
+              </tbody>
+            </table>
+            <div class="empty-members-state hidden" id="emptyMembersMsg">
+              <p>No registered members found. Register new members on the website to see them here.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ADMIN CARD PREVIEW MODAL -->
+      <div class="card-modal-backdrop hidden" id="adminCardModal">
+        <div class="card-modal-content">
+          <div class="modal-header">
+            <h3>🪪 AIYP Official Membership Card Preview</h3>
+            <button type="button" class="btn-close-modal" id="closeCardModal">✕</button>
+          </div>
+          <div class="modal-body" id="modalCardHolder">
+            <!-- Rendered preview -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast">Updates saved successfully</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
+    <script src="/api/env"></script>
+    <script src="supabase-config.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

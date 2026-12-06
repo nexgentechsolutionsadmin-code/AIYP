@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALL INDIA YOUTH PARTY | அகில இந்திய இளைஞர் கட்சி</title>
+  <meta name="description"
+    content="Official public platform for All India Youth Party (AIYP) - அகில இந்திய இளைஞர் கட்சி. Youth leadership, transparent governance, party principles, digital membership, and citizen engagement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Libre+Baskerville:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Topbar with Language Selection -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-i18n="topbar_title">அதிகாரப்பூர்வ மக்கள் தளம் • அகில இந்திய இளைஞர் கட்சி</span>
+      </div>
+      <div class="topbar-right">
+        <!-- Language Selector Pill -->
+        <div class="lang-switch-wrap" title="Choose Language / இந்திய மொழிகள்">
+          <select id="globalLangSelect" class="lang-select-dropdown" aria-label="Choose Language">
+            <option value="ta">🇮🇳 தமிழ் (Tamil)</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="hi">🇮🇳 हिन्दी (Hindi)</option>
+            <option value="te">🇮🇳 తెలుగు (Telugu)</option>
+            <option value="ml">🇮🇳 മലയാളം (Malayalam)</option>
+            <option value="kn">🇮🇳 ಕನ್ನಡ (Kannada)</option>
+            <option value="bn">🇮🇳 বাংলা (Bengali)</option>
+            <option value="mr">🇮🇳 मराठी (Marathi)</option>
+            <option value="gu">🇮🇳 ગુજરાતી (Gujarati)</option>
+            <option value="pa">🇮🇳 ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="or">🇮🇳 ଓଡ଼ିଆ (Odia)</option>
+          </select>
+        </div>
+        <a href="register.html" id="topbarJoinBtn" class="topbar-gold-btn" data-i18n="btn_join_member">உறுப்பினர்
+          சேர்க்கை</a>
+        <a href="login.html" id="topbarLoginBtn" data-i18n="btn_member_login">உறுப்பினர் உள்நுழைவு</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Navigation -->
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <a class="brand-wrap brand-admin-link" href="index.html" aria-label="All India Youth Party Home">
+        <div class="brand-mark aiyp-brand-logo">
+          <img src="assets/aiyp_handshake_logo.png" alt="AIYP Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <strong data-i18n="brand_name_main">அகில இந்திய</strong>
+          <span data-i18n="brand_name_sub">இளைஞர் கட்சி</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+      <div class="nav-menu">
+        <a href="#home" data-i18n="nav_home">முகப்பு</a>
+        <a href="#principles" data-i18n="nav_principles">கொள்கைகள்</a>
+        <a href="#leadership" data-i18n="nav_leadership">தலைமை</a>
+        <a href="#manifesto" data-i18n="nav_manifesto">தேர்தல் அறிக்கை</a>
+        <a href="card.html" class="nav-highlight-link" data-i18n="nav_card_portal">🪪 உறுப்பினர் அட்டை</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="home">
+    <!-- HERO SECTION WITH RICH BACKGROUND IMAGE & YOUTH LEADERSHIP THEME -->
+    <section class="hero" id="heroSection">
+      <div class="hero-bg-overlay"></div>
+      <div class="container hero-grid-single">
+        <div class="hero-copy">
+          <div class="hero-badge-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_eyebrow">அகில இந்திய இளைஞர் கட்சி • அதிகாரப்பூர்வ இயக்கம்</span>
+          </div>
+          <h1 data-i18n="hero_title">இளைஞர் சக்தியால் மலரும் புதிய பாரதம் • வெளிப்படையான நல்லாட்சி!</h1>
+          <p id="siteAnnouncementText" class="lead site-announcement" hidden></p>
+          <p class="lead" data-i18n="hero_subtitle">
+            ஊழலற்ற மக்கள் நல அரசு, சமச்சீர் இலவசக் கல்வி, வேலைவாய்ப்பு புரட்சி மற்றும் சமத்துவ சமூக நீதிக்கான வரலாற்று
+            மக்கள் இயக்கம்.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="register.html" id="heroJoinBtn" data-i18n="hero_btn_join">🪪 உறுப்பினர்
+              அட்டையைப் பெறுக</a>
+            <a class="btn btn-secondary" href="login.html" id="heroLoginBtn" data-i18n="hero_btn_login">📱 உறுப்பினர்
+              உள்நுழைவு</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="stats-strip">
+      <div class="container stats-grid">
+        <div>
+          <strong data-i18n="stat_1_val">2029</strong>
+          <span data-i18n="stat_1">இளைஞர் புரட்சி 2029</span>
+        </div>
+        <div>
+          <strong data-i18n="stat_2_val">இளைஞர் சக்தி</strong>
+          <span data-i18n="stat_2">மக்கள் நல்லாட்சி</span>
+        </div>
+        <div>
+          <strong data-i18n="stat_3_val">மக்கள் நலம்</strong>
+          <span data-i18n="stat_3">சமூக நீதி & சமத்துவம்</span>
+        </div>
+        <div>
+          <strong data-i18n="stat_4_val">டிஜிட்டல்</strong>
+          <span data-i18n="stat_4">மக்கள் பங்கேற்பு</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTY PRINCIPLES SECTION (கொள்கைகள்) - LINE-BY-LINE FORMAT -->
+    <section class="content-section principles-section" id="principles">
+      <div class="container">
+        <div class="section-head centered">
+          <div>
+            <p class="kicker" data-i18n="principles_kicker">AIYP வழிகாட்டும் கொள்கைகள்</p>
+            <h2 data-i18n="principles_title">கட்சியின் அடிப்படைக் கொள்கைகள் (Principles)</h2>
+            <p class="section-subtext" data-i18n="principles_subtitle">
+              அகில இந்திய இளைஞர் கட்சியின் 7 அடிப்படை வழிகாட்டும் கொள்கைகளும் லட்சியங்களும்
+            </p>
+          </div>
+        </div>
+
+        <div class="principles-line-list">
+
+          <!-- Principle 1: Youth First -->
+          <article class="principle-line-item highlight">
+            <div class="principle-line-badge">⚡ 01</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p1_title">இளைஞர்களுக்கு முன்னுரிமை (Youth First)</h3>
+              <p data-i18n="p1_desc">
+                கொள்கை முடிவெடுப்பதில் இளைஞர்கள் தலைமையேற்க வேண்டும். கட்சியின் 50%க்கும் அதிகமான பொறுப்புகளும் தேர்தல்
+                வாய்ப்புகளும் 40 வயதிற்குட்பட்டோருக்கே ஒதுக்கப்படும்.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p1_tag">#YouthFirst #இளைஞர்களுக்குமுன்னுரிமை</div>
+          </article>
+
+          <!-- Principle 2: Transparency -->
+          <article class="principle-line-item">
+            <div class="principle-line-badge">🔍 02</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p2_title">வெளிப்படைத்தன்மை (Transparency)</h3>
+              <p data-i18n="p2_desc">
+                கட்சியின் அனைத்து நிதி, நன்கொடைகள் மற்றும் நிர்வாக முடிவுகள் அனைத்தும் ஒவ்வொரு ஆண்டும் வெளிப்படையாக
+                பொதுமக்களுக்கு வெளியிடப்படும்.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p2_tag">#Transparency #வெளிப்படைத்தன்மை</div>
+          </article>
+
+          <!-- Principle 3: Merit over Birth -->
+          <article class="principle-line-item">
+            <div class="principle-line-badge">🎖️ 03</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p3_title">திறமைக்கே முதலிடம் (Merit over Birth)</h3>
+              <p data-i18n="p3_desc">
+                பொறுப்புகளும் பதவிகளும் தகுதி, உழைப்பு மற்றும் மக்கள் சேவையின் அடிப்படையிலேயே வழங்கப்படும்; குடும்ப
+                ஆதிக்கத்திற்கோ பணபலத்திற்கோ இடமில்லை.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p3_tag">#MeritOverBirth #திறமைக்கேமுதலிடம்</div>
+          </article>
+
+          <!-- Principle 4: Unity in Diversity -->
+          <article class="principle-line-item">
+            <div class="principle-line-badge">🇮🇳 04</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p4_title">வேற்றுமையில் ஒற்றுமை (Unity in Diversity)</h3>
+              <p data-i18n="p4_desc">
+                அனைத்து மதங்கள், சாதிகள், மொழிகள் மற்றும் பிராந்திய மக்களையும் சமமாக மதித்து, சகோதரத்துவத்துடன் தேசிய
+                ஒருமைப்பாட்டை நிலைநிறுத்துதல்.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p4_tag">#UnityInDiversity #வேற்றுமையில்ஒற்றுமை</div>
+          </article>
+
+          <!-- Principle 5: Integrity in Public Life -->
+          <article class="principle-line-item">
+            <div class="principle-line-badge">⚖️ 05</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p5_title">நேர்மையான அரசியல் (Integrity in Public Life)</h3>
+              <p data-i18n="p5_desc">
+                ஊழலுக்கு எதிரான சமரசமற்ற கடுமையான நிலைப்பாடு. அனைத்து கட்சி உறுப்பினர்கள் மற்றும் மக்கள்
+                பிரதிநிதிகளுக்கும் கண்டிப்பான நடத்தை விதிகள்.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p5_tag">#Integrity #நேர்மையானஅரசியல்</div>
+          </article>
+
+          <!-- Principle 6: Accountability -->
+          <article class="principle-line-item">
+            <div class="principle-line-badge">📋 06</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p6_title">பொறுப்புணர்வு (Accountability)</h3>
+              <p data-i18n="p6_desc">
+                தேர்ந்தெடுக்கப்பட்ட மக்கள் பிரதிநிதிகள் மற்றும் நிர்வாகிகள் தங்களின் செயல்பாட்டு அறிக்கையை ஒவ்வொரு ஆறு
+                மாதங்களுக்கும் ஒருமுறை பொதுமக்களிடம் சமர்ப்பிப்பார்கள்.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p6_tag">#Accountability #பொறுப்புணர்வு</div>
+          </article>
+
+          <!-- Principle 7: Equality -->
+          <article class="principle-line-item">
+            <div class="principle-line-badge">🤝 07</div>
+            <div class="principle-line-content">
+              <h3 data-i18n="p7_title">சமத்துவம் (Equality)</h3>
+              <p data-i18n="p7_desc">
+                பெண்கள், சிறுபான்மையினர் மற்றும் விளிம்புநிலை சமுதாய மக்களுக்கு அரசியல், கல்வி, வேலைவாய்ப்பில் சம
+                வாய்ப்பு மற்றும் பாதுகாப்பு உறுதி செய்யப்படும்.
+              </p>
+            </div>
+            <div class="principle-line-tag" data-i18n="p7_tag">#Equality #சமத்துவம்</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP VISION SECTION -->
+    <section class="leadership" id="leadership">
+      <div class="container leadership-grid">
+        <div class="leader-photo-wrap">
+          <div class="leader-photo-card">
+            <div class="leader-photo" id="siteLeaderPhoto"></div>
+            <div class="leader-caption">
+              <span class="leader-badge-pill" data-i18n="leader_role_badge">🇮🇳 நிறுவனர் & தலைவர்</span>
+              <h3 data-i18n="leader_name">காந்தி ரமேஷ். பி</h3>
+              <p class="leader-subtext" data-i18n="leader_sub">Founder & Leader, AIYP</p>
+            </div>
+            <!-- Message to Youth Quote Card -->
+            <div class="leader-quote-card">
+              <div class="quote-icon">“</div>
+              <blockquote data-i18n="leader_quote">“இந்தியாவின் எதிர்காலம் உங்கள் கைகளில் உள்ளது. வாருங்கள், இணைந்து
+                உருவாக்குவோம்.”</blockquote>
+              <cite data-i18n="leader_quote_author">- காந்தி ரமேஷ். பி (நிறுவனர் & தலைவர்)</cite>
+            </div>
+          </div>
+        </div>
+
+        <div class="leader-copy">
+          <div class="leader-top-badge" data-i18n="leader_kicker">நிறுவனர் & தலைவர்</div>
+          <h2 data-i18n="leader_name">காந்தி ரமேஷ். பி</h2>
+          <p class="leader-role-tag" data-i18n="leader_role">நிறுவனர் & தலைவர், அகில இந்திய இளைஞர் கட்சி</p>
+
+          <div class="leader-bio-block">
+            <h4 class="leader-block-title" data-i18n="leader_about_heading">அறிமுகம் (About)</h4>
+            <p data-i18n="leader_bio_1">
+              காந்தி ரமேஷ். பி அவர்கள் இந்தியாவின் இளைஞர்களுக்காக உருவாக்கப்பட்ட அகில இந்திய இளைஞர் கட்சியின் நிறுவனரும்
+              தலைவரும் ஆவார். நாட்டின் எதிர்காலத்தை, அதில் வாழப்போகும் இளைய தலைமுறையே வடிவமைக்க வேண்டும் என்பது அவரது
+              நம்பிக்கை. வாய்ப்பு, நேர்மை, பங்கேற்பு ஆகியவற்றை அடிப்படையாகக் கொண்ட அரசியலில், இளைஞர்கள் வாக்களிப்பதோடு
+              நின்றுவிடாமல் தலைமையேற்க வேண்டும் என்பதே அவரது இலக்கு.
+            </p>
+          </div>
+
+          <!-- Vision 5 points -->
+          <div class="leader-vision-block">
+            <h4 class="leader-block-title" data-i18n="leader_vision_title">தொலைநோக்குப் பார்வை (Vision)</h4>
+            <ul class="leader-vision-list">
+              <li>
+                <span class="vision-bullet">✓</span>
+                <span data-i18n="leader_v1">ஒவ்வொரு இந்திய இளைஞருக்கும் தரமான கல்வியும் திறன் பயிற்சியும்</span>
+              </li>
+              <li>
+                <span class="vision-bullet">✓</span>
+                <span data-i18n="leader_v2">வேலைவாய்ப்பு, புதிய தொழில் முயற்சிகள் மற்றும் தொழில்முனைவோருக்கு
+                  ஆதரவு</span>
+              </li>
+              <li>
+                <span class="vision-bullet">✓</span>
+                <span data-i18n="leader_v3">தூய்மையான, வெளிப்படையான, பொறுப்புடைய ஆட்சி</span>
+              </li>
+              <li>
+                <span class="vision-bullet">✓</span>
+                <span data-i18n="leader_v4">இந்திய அரசியலில் அதிக இளம் வேட்பாளர்களும் தலைவர்களும்</span>
+              </li>
+              <li>
+                <span class="vision-bullet">✓</span>
+                <span data-i18n="leader_v5">வலிமையான, ஒற்றுமையான, தன்னிறைவு பெற்ற இந்தியா</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mission 2029 Highlight Card -->
+          <div class="leader-mission-card">
+            <div class="mission-header">
+              <span class="mission-badge" data-i18n="leader_mission_badge">இலக்கு 2029 (Mission 2029)</span>
+              <h4 data-i18n="leader_mission_title">2029 பொதுத்தேர்தல் தலைமைப் பிரகடனம்</h4>
+            </div>
+            <p data-i18n="leader_mission_desc">
+              அகில இந்திய இளைஞர் கட்சி 2029 பொதுத் தேர்தலுக்குத் தயாராகி வருகிறது; காந்தி ரமேஷ். பி அவர்கள் கட்சியின்
+              பிரதமர் முகமாக முன்னிறுத்தப்படுகிறார். ஒவ்வொரு மாநிலம், மொழி, சமூகத்தைச் சேர்ந்த இளைஞர்களின் குரலையும் ஒரே
+              தேசிய மேடையில் இணைப்பதே எங்கள் நோக்கம்.
+            </p>
+          </div>
+
+          <div class="leader-action-row">
+            <a href="register.html" class="btn btn-primary btn-sm" data-i18n="btn_leader_join">🪪 கட்சியில்
+              இணையுங்கள்</a>
+            <a href="login.html" class="btn btn-secondary btn-sm leader-login-btn" data-i18n="btn_member_login">📱
+              உறுப்பினர் உள்நுழைவு</a>
+          </div>
+
+          <div class="tag-row">
+            <span>#GandhiRamesh</span>
+            <span>#AIYP2029</span>
+            <span>#YouthPower</span>
+            <span>#AllIndiaYouthParty</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO SECTION - LINE-BY-LINE FORMAT -->
+    <section class="manifesto-section" id="manifesto">
+      <div class="container">
+        <div class="section-head centered">
+          <div>
+            <p class="kicker" data-i18n="manifesto_kicker">சித்தாந்தங்கள் & இலக்கு 2029</p>
+            <h2 data-i18n="manifesto_title">கட்சியின் வழிகாட்டும் 8 சித்தாந்தங்கள் (Ideologies)</h2>
+            <p class="section-subtext" data-i18n="manifesto_subtitle">
+              புதிய பாரதத்தை படைக்க அகில இந்திய இளைஞர் கட்சியின் 8 அடிப்படை வழிகாட்டு நெறிகள்
+            </p>
+          </div>
+        </div>
+
+        <div class="manifesto-line-list">
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">01</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m1_title">கல்வி மற்றும் திறன் வளர்ச்சி</h3>
+              <p data-i18n="m1_desc">தரமான கல்வி, செயல்முறை திறன் பயிற்சி மற்றும் தனித்திறன்களுக்கு ஏற்ற உத்தரவாதமான
+                வேலைவாய்ப்பு உருவாக்கம்.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">02</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m2_title">இளைஞர் தொழில்முனைவு</h3>
+              <p data-i18n="m2_desc">ஸ்டார்ட்அப்கள், சிறுதொழில்கள் மற்றும் சுயவேலைவாய்ப்புகளுக்கு எளிய கடனுதவி மற்றும்
+                வழிகாட்டுதல் (Mentoring) ஆதரவு.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">03</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m3_title">தொழில்நுட்பம் மற்றும் புத்தாக்கம்</h3>
+              <p data-i18n="m3_desc">டிஜிட்டல் நிர்வாகம், ஆராய்ச்சி நிதி ஒதுக்கீடு மற்றும் கிராமப்புறங்களுக்கும் தடையற்ற
+                நவீன தொழில்நுட்ப வசதிகள்.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">04</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m4_title">நீடித்த வளர்ச்சி</h3>
+              <p data-i18n="m4_desc">தூய பசுமை எரிசக்தி, நீர்நிலைகள் பாதுகாப்பு மற்றும் எதிர்கால தலைமுறைக்கான தூய்மையான
+                சுற்றுச்சூழல் பாதுகாப்பு.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">05</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m5_title">சமூக நீதி</h3>
+              <p data-i18n="m5_desc">சுகாதாரம், கல்வி மற்றும் பொது வாய்ப்புகளை அனைவருக்கும் சமமாக வழங்கி சமுதாயப்
+                பொருளாதார ஏற்றத்தாழ்வுகளைக் குறைத்தல்.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">06</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m6_title">மக்கள் பங்கேற்பு ஜனநாயகம்</h3>
+              <p data-i18n="m6_desc">இளைஞர் மன்றங்கள், பொது மக்கள் கருத்தறியும் கூட்டங்கள் மற்றும் இணையவழி
+                பின்னூட்டங்கள் மூலம் மக்களை நிர்வாகத்தில் ஈடுபடுத்துதல்.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">07</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m7_title">வலிமையான தன்னிறைவு இந்தியா</h3>
+              <p data-i18n="m7_desc">உள்நாட்டுத் தொழில், நவீன விவசாயம் மற்றும் புத்தாக்கத்திற்கு ஆதரவளித்து தற்சார்பு
+                கொண்ட பொருளாதாரத்தை உருவாக்குதல்.</p>
+            </div>
+          </article>
+
+          <article class="manifesto-line-item">
+            <div class="manifesto-line-badge">08</div>
+            <div class="manifesto-line-content">
+              <h3 data-i18n="m8_title">ஆரோக்கியம் மற்றும் விளையாட்டு</h3>
+              <p data-i18n="m8_desc">மன மற்றும் உடல் நல்வாழ்வு, மற்றும் ஒவ்வொரு மாவட்டத்திலும் உலகத்தரம் வாய்ந்த நவீன
+                விளையாட்டு வசதிகள்.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN MEMBER CTA BANNER -->
+    <section class="join" id="join">
+      <div class="container join-grid">
+        <div class="join-copy">
+          <p class="kicker" data-i18n="join_kicker">உறுப்பினர் சேர்க்கை</p>
+          <h2 data-i18n="join_title">அகில இந்திய இளைஞர் கட்சியில் இணையுங்கள்</h2>
+          <p data-i18n="join_subtitle">
+            Verify your email, add your membership details, and receive your official digital card.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="register.html" data-i18n="btn_join_member_now">🪪 புதிய உறுப்பினர்
+              பதிவு</a>
+            <a class="btn btn-secondary" href="login.html" data-i18n="btn_login_portal">📱 உறுப்பினர் உள்நுழைவு</a>
+          </div>
+        </div>
+
+        <div class="membership-box">
+          <div class="logo-panel aiyp-brand-logo">
+            <img src="assets/aiyp_handshake_logo.png" alt="AIYP Logo" class="brand-logo-img" />
+          </div>
+          <ul>
+            <li><a href="#home" data-i18n="nav_home">முகப்பு</a></li>
+            <li><a href="#principles" data-i18n="nav_principles">கொள்கைகள்</a></li>
+            <li><a href="#leadership" data-i18n="nav_leadership">தலைமை</a></li>
+            <li><a href="#manifesto" data-i18n="nav_manifesto">தேர்தல் அறிக்கை</a></li>
+            <li><a href="card.html" data-i18n="nav_card_portal">உறுப்பினர் அட்டை →</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p><span data-i18n="footer_copyright">© 2026 All India Youth Party (AIYP). All rights reserved.</span>
+          &nbsp;|&nbsp; <span data-i18n="footer_designed_by">Designed and developed by</span> <a
+            href="https://www.nexgentechs.in/" target="_blank" rel="noopener noreferrer"
+            class="dev-credit-link"><strong>NexGen Tech Solutions</strong></a> &nbsp;|&nbsp; <a href="admin.html"
+            class="dev-credit-link">Admin</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
+  <script src="/api/env"></script>
+  <script src="supabase-config.js"></script>
+  <script src="language-translations.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

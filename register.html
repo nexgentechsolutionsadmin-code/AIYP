@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIYP New Member Registration | அகில இந்திய இளைஞர் கட்சி - உறுப்பினர் சேர்க்கை</title>
+    <meta
+      name="description"
+      content="Official New Member Registration Portal for All India Youth Party (AIYP) - அகில இந்திய இளைஞர் கட்சி. Register details, upload photo and generate instant 3D Digital ID card."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Libre+Baskerville:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="card-page-body">
+    <!-- Topbar with Language Selection -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <span data-i18n="topbar_title">அதிகாரப்பூர்வ மக்கள் தளம் • அகில இந்திய இளைஞர் கட்சி</span>
+        </div>
+        <div class="topbar-right">
+          <!-- Language Selector Pill -->
+          <div class="lang-switch-wrap" title="Choose Language">
+            <select id="globalLangSelect" class="lang-select-dropdown" aria-label="Choose Language">
+              <option value="ta">🇮🇳 தமிழ் (Tamil)</option>
+              <option value="en">🇬🇧 English</option>
+              <option value="hi">🇮🇳 हिन्दी (Hindi)</option>
+              <option value="te">🇮🇳 తెలుగు (Telugu)</option>
+              <option value="ml">🇮🇳 മലയാളം (Malayalam)</option>
+              <option value="kn">🇮🇳 ಕನ್ನಡ (Kannada)</option>
+              <option value="bn">🇮🇳 বাংলা (Bengali)</option>
+              <option value="mr">🇮🇳 मराठी (Marathi)</option>
+              <option value="gu">🇮🇳 ગુજરાતી (Gujarati)</option>
+              <option value="pa">🇮🇳 ਪੰਜਾਬੀ (Punjabi)</option>
+              <option value="or">🇮🇳 ଓଡ଼ିଆ (Odia)</option>
+            </select>
+          </div>
+          <a href="index.html" class="topbar-back-btn" data-i18n="btn_home">← முகப்பு</a>
+          <a href="login.html" class="topbar-gold-btn" data-i18n="btn_member_login">உறுப்பினர் உள்நுழைவு</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Header -->
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a class="brand-wrap brand-admin-link" href="index.html" aria-label="All India Youth Party Home">
+          <div class="brand-mark aiyp-brand-logo">
+            <img src="assets/aiyp_handshake_logo.png" alt="AIYP Logo" class="brand-logo-img" />
+          </div>
+          <div class="brand-text">
+            <strong data-i18n="brand_name_main">அகில இந்திய</strong>
+            <span data-i18n="brand_name_sub">இளைஞர் கட்சி</span>
+          </div>
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+        <div class="nav-menu">
+          <a href="index.html" data-i18n="nav_home">முகப்பு</a>
+          <a href="index.html#principles" data-i18n="nav_principles">கொள்கைகள்</a>
+          <a href="index.html#leadership" data-i18n="nav_leadership">தலைமை</a>
+          <a href="index.html#manifesto" data-i18n="nav_manifesto">தேர்தல் அறிக்கை</a>
+          <a href="login.html" data-i18n="btn_member_login">உறுப்பினர் உள்நுழைவு</a>
+          <a href="card.html" class="nav-highlight-link" data-i18n="nav_card_portal">🪪 உறுப்பினர் அட்டை</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Dedicated Member Registration Hero Banner -->
+    <section class="card-portal-hero">
+      <div class="container">
+        <div class="portal-hero-content">
+          <div class="badge-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="reg_form_title">புதிய உறுப்பினர் பதிவு படிவம்</span>
+          </div>
+          <h1 data-i18n="btn_join_member">கழக உறுப்பினர் சேர்க்கை</h1>
+          <p class="portal-hero-lead" data-i18n="join_subtitle">
+            Verify your email with OTP, add your membership details, and generate your official AIYP digital ID card.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Registration Form Content -->
+    <main class="card-main-portal">
+      <div class="container">
+        <div class="form-column" style="max-width: 840px; margin: 0 auto;">
+          <div class="form-header-bar">
+            <div class="form-header-title">
+              <span class="pulse-dot"></span>
+              <strong data-i18n="reg_form_title">புதிய உறுப்பினர் பதிவு படிவம்</strong>
+            </div>
+          </div>
+
+          <form id="memberForm" class="member-form">
+            <div class="field-grid two-col">
+              <label>
+                <span data-i18n="form_lbl_name">முழு பெயர் <span class="req">*</span></span>
+                <input type="text" id="mName" data-i18n-placeholder="form_placeholder_name" placeholder="எ.கா: கே. விஜய் ஆனந்த்" required />
+              </label>
+
+              <label>
+                <span data-i18n="form_lbl_phone">தொலைபேசி எண் <span class="req">*</span></span>
+                <input type="tel" id="mPhone" placeholder="10-digit mobile number" maxlength="10" required />
+              </label>
+            </div>
+
+            <div class="field-grid two-col">
+              <label>
+                <span data-i18n="form_lbl_state">மாநிலம் <span class="req">*</span></span>
+                <select id="mState" required>
+                  <option value="" data-i18n="opt_select_state">-- மாநிலத்தைத் தேர்ந்தெடுக்கவும் --</option>
+                </select>
+              </label>
+
+              <label>
+                <span data-i18n="form_lbl_district">மாவட்டம் <span class="req">*</span></span>
+                <select id="mDistrict" required disabled>
+                  <option value="" data-i18n="opt_select_district">-- மாவட்டத்தைத் தேர்ந்தெடுக்கவும் --</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid two-col">
+              <label>
+                <span data-i18n="form_lbl_constituency">சட்டமன்ற தொகுதி</span>
+                <input type="text" id="mConstituency" data-i18n-placeholder="form_placeholder_constituency" placeholder="எ.கா: கொளத்தூர்" />
+              </label>
+
+              <label>
+                <span data-i18n="form_lbl_blood">இரத்த வகை <span class="req">*</span></span>
+                <select id="mBlood" required>
+                  <option value="O+">O+</option>
+                  <option value="O-">O-</option>
+                  <option value="A+">A+</option>
+                  <option value="A-">A-</option>
+                  <option value="B+">B+</option>
+                  <option value="B-">B-</option>
+                  <option value="AB+">AB+</option>
+                  <option value="AB-">AB-</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              <span data-i18n="form_lbl_email">மின்னஞ்சல் முகவரி <span class="req">*</span></span>
+              <input type="email" id="mEmail" placeholder="member@example.com" autocomplete="email" required />
+            </label>
+
+            <label>
+              <span data-i18n="form_lbl_address">வசிப்பிட முகவரி <span class="req">*</span></span>
+              <textarea id="mAddress" data-i18n-placeholder="form_placeholder_address" rows="2" placeholder="கதவு எண், தெரு பெயர், பகுதி, நகரம், பின்கோடு" required></textarea>
+            </label>
+
+            <label class="consent-row">
+              <input type="checkbox" id="memberConsent" required />
+              <span data-i18n="form_consent_text">I agree that my details can be stored for AIYP membership.</span>
+            </label>
+
+            <!-- Member Photo Upload -->
+            <div class="photo-upload-container">
+              <span class="upload-label" data-i18n="form_lbl_photo">உறுப்பினர் புகைப்படம்</span>
+              <div class="upload-box-wrapper">
+                <label class="photo-dropzone" for="mPhotoInput">
+                  <input type="file" id="mPhotoInput" accept="image/*" />
+                  <div class="dropzone-content">
+                    <span class="dropzone-icon">📷</span>
+                    <div class="dropzone-text">
+                      <strong data-i18n="upload_btn_text">புகைப்படத்தை தேர்வு செய்க</strong>
+                      <span data-i18n="upload_hint">PNG, JPG வடிவம் (பாஸ்போர்ட் அளவு பரிந்துரைக்கப்படுகிறது)</span>
+                    </div>
+                  </div>
+                </label>
+                <div class="photo-preview-thumb" id="photoPreviewThumb">
+                  <span class="thumb-empty-txt" data-i18n="photo_preview_txt">படம்</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-btn-row">
+              <button type="submit" class="btn btn-primary btn-save-member">
+                <span data-i18n="btn_save_generate">✓ உறுப்பினர் அட்டையை உருவாக்குக</span>
+              </button>
+              <button type="button" id="resetFormBtn" class="btn btn-secondary btn-reset" data-i18n="btn_reset">
+                அழிக்க
+              </button>
+            </div>
+
+            <div style="text-align: center; margin-top: 14px; font-size: 0.9rem; font-weight: 700;">
+              <span><span data-i18n="form_existing_member">ஏற்கனவே உறுப்பினரா?</span> <a href="login.html" style="color: var(--tvk-red); font-weight: 900;" data-i18n="form_login_link">உறுப்பினர் உள்நுழைவு செய்க →</a></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <div class="photo-crop-modal" id="photoCropModal" aria-hidden="true">
+      <section class="photo-crop-dialog" role="dialog" aria-modal="true" aria-labelledby="photoCropTitle">
+        <h2 id="photoCropTitle"></h2>
+        <p id="photoCropInstructions"></p>
+        <canvas id="photoCropCanvas" width="300" height="360"></canvas>
+        <label class="photo-crop-zoom">
+          <span id="photoCropZoomLabel"></span>
+          <input type="range" id="photoCropZoom" min="1" max="3" step="0.01" value="1" />
+        </label>
+        <p class="photo-crop-error" id="photoCropError" role="alert" hidden></p>
+        <div class="photo-crop-actions">
+          <button type="button" class="btn btn-secondary" id="photoCropCancel"></button>
+          <button type="button" class="btn btn-primary" id="photoCropApply"></button>
+        </div>
+      </section>
+    </div>
+
+    <div class="photo-crop-modal" id="regOtpModal" aria-hidden="true">
+      <section class="photo-crop-dialog reg-otp-dialog" role="dialog" aria-modal="true" aria-labelledby="regOtpTitle">
+        <h2 id="regOtpTitle" data-i18n="auth_card_title">Email verification</h2>
+        <p class="reg-otp-subtitle">
+          <span data-i18n="otp_sent_to">Verification code sent to:</span>
+          <strong id="regOtpEmailDisplay"></strong>
+        </p>
+        <p class="reg-otp-hint" data-i18n="otp_spam_hint">Check your inbox and spam folder. The code contains six digits.</p>
+        <form id="regOtpForm" class="auth-subform">
+          <label>
+            <span data-i18n="lbl_enter_otp">Enter 6-Digit OTP</span>
+            <input type="text" id="regOtpCodeInput" class="otp-large-input" placeholder="• • • • • •" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required />
+          </label>
+          <div class="photo-crop-actions">
+            <button type="button" class="btn btn-secondary" id="regOtpCancelBtn" data-i18n="btn_cancel">Cancel</button>
+            <button type="button" class="btn-resend-link" id="regOtpResendBtn" data-i18n="btn_resend">Resend OTP</button>
+            <button type="submit" class="btn btn-primary" id="regOtpVerifyBtn" data-i18n="btn_verify_otp">✓ Verify &amp; Open Card</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p><span data-i18n="footer_copyright">© 2026 All India Youth Party (AIYP). All rights reserved.</span> &nbsp;|&nbsp; <span data-i18n="footer_designed_by">Designed and developed by</span> <a href="https://www.nexgentechs.in/" target="_blank" rel="noopener noreferrer" class="dev-credit-link"><strong>NexGen Tech Solutions</strong></a> &nbsp;|&nbsp; <a href="admin.html" class="dev-credit-link">Admin</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.min.js"></script>
+    <script src="/api/env"></script>
+    <script src="supabase-config.js"></script>
+    <script src="india-locations.js"></script>
+    <script src="language-translations.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
